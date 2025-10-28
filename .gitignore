@@ -1,0 +1,32 @@
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+mainenv/
+tfenv/
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Logs / Artifacts
+*.log
+models/lightning_logs/
+lightning_logs/
+
+# Archives
+data/*.zip
+data/*.rar
+results/**/*.zip
+
+# Misc
+*.tmp
